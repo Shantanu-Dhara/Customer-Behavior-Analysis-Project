@@ -4,6 +4,10 @@
 
 An end-to-end customer shopping behavior analysis project designed to uncover **customer trends, purchasing patterns, product performance, discount impact, subscription behavior, and customer loyalty** to support data-driven business decisions.
 
+![Dashboard](dashboard/dashboard.png)
+
+**Live dashboard:** [Click](https://app.powerbi.com/view?r=eyJrIjoiNjZjM2QwOWMtYWQ2YS00YmViLWJkYjEtNTNlNTk1YzdmZDc4IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+
 ---
 
 ## 🎯 Project Overview
